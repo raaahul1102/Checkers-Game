@@ -2,6 +2,8 @@ import pygame
 import math
 from copy import deepcopy
 
+import utils.transport
+import utils.session
 FPS =60
 WIDTH, HEIGHT = 700, 700
 ROWS, COLS = 8,8
